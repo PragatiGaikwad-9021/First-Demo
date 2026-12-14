@@ -1,3 +1,4 @@
 # First-demo
 This is my first Git Repository
-author Pragati Gaikwad
+author Pragati Mahadev Gaikwad
+
